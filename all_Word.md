@@ -120,3 +120,5 @@ description: All words in this project.
 [等M軌跡（Constant-M Loci）](_Word/constant-m-loci.md)，
 [等N軌跡（Constant-N Loci）](_Word/constant-n-loci.md)，
 [単一フィードバック系（Unity Feedback System）](_Word/unity-feedback-system.md)，
+[零次ホールド（Zero-Order Hold, ZOH）](_Word/zero-order-hold.md)，
+[部分分数展開（Partial Fraction Expantion, PFE）](_Word/partial-fraction-expantion.md)，
