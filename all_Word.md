@@ -122,3 +122,5 @@ description: All words in this project.
 [単一フィードバック系（Unity Feedback System）](_Word/unity-feedback-system.md)，
 [零次ホールド（Zero-Order Hold, ZOH）](_Word/zero-order-hold.md)，
 [部分分数展開（Partial Fraction Expantion, PFE）](_Word/partial-fraction-expantion.md)，
+[最適レギュレータ（Linear Quadratic Regulator, LQR）](_Word/linear-quadratic-regulator.md)，
+[ILQ設計法（Inverse Linear Quadratic Design Method, ILQ）](_Word/inverse-linear-quadratic-design-method.md)，
