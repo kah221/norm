@@ -124,3 +124,4 @@ description: All words in this project.
 [部分分数展開（Partial Fraction Expantion, PFE）](_Word/partial-fraction-expantion.md)，
 [最適レギュレータ（Linear Quadratic Regulator, LQR）](_Word/linear-quadratic-regulator.md)，
 [ILQ設計法（Inverse Linear Quadratic Design Method, ILQ）](_Word/inverse-linear-quadratic-design-method.md)，
+[ラバン特徴量（Laban Features）](_Word/laban-features.md)，

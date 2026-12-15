@@ -38,7 +38,8 @@ source:
 - $a_i$：（ $\boldsymbol{T}_{xa}$ ）$\Sigma_{i-1}$ を $x_i$ 軸方向に $a_i$ 並進
 - $\alpha_i$：（ $\boldsymbol{T}_{x\alpha}$ ）$\Sigma_{i-1}$ を $x_i$ 軸まわりに $\alpha_i$ 回転  
 
-↓それぞれ座標変換行列に（参照：[回転行列](_Word/rotation-matrix.md)）
+↓それぞれ座標変換行列に（参照：[回転行列](_Word/rotation-matrix.md)）  
+　※ $\cos \theta$ を $C_\theta$ ，$\sin \theta$ を $S_\theta$ と表記する
 
 $$
 \begin{align*}
